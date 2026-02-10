@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Елисей Гизатуллин - Крутой программист</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 50px 0;
+        }
+        
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.5em;
+            color: #f3f3f3;
+        }
+        
+        .content {
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 40px;
+            margin: 30px 0;
+            backdrop-filter: blur(10px);
+        }
+        
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .skill-card {
+            background: rgba(255,255,255,0.15);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .skill-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            border-top: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #4CAF50;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+        
+        .cta-button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Елисей Гизатуллин</h1>
+            <p class="subtitle">Крутой программист</p>
+        </header>
+        
+        <div class="content">
+            <h2>О программисте</h2>
+            <p>Елисей Гизатуллин - талантливый программист, который постоянно развивается и достигает высоких результатов в своей области.</p>
+            
+            <div class="skills">
+                <div class="skill-card">
+                    <h3>Python</h3>
+                    <p>Продвинутый уровень</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Веб-разработка</h3>
+                    <p>Full Stack</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Алгоритмы</h3>
+                    <p>Эксперт</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Machine Learning</h3>
+                    <p>Профессионал</p>
+                </div>
+            </div>
+            
+            <h3>Почему он крутой:</h3>
+            <ul>
+                <li>Быстро решает сложные задачи</li>
+                <li>Пишет чистый и понятный код</li>
+                <li>Постоянно учится новому</li>
+                <li>Помогает другим программистам</li>
+                <li>Создает крутые проекты</li>
+            </ul>
+            
+            <a href="#" class="cta-button">Связаться с Елисеем</a>
+        </div>
+        
+        <footer>
+            <p>© 2026 Елисей Гизатуллин - Крутой программист</p>
+        </footer>
+    </div>
+</body>
+</html>
